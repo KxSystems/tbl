@@ -1,0 +1,35 @@
+context:
+  version: ${{ env.get("PKG_VERSION", default="0.0.0") }}
+
+package:
+  name: q-kx-tbl
+  version: ${{ version }}
+
+source:
+  path: ..
+  filter:
+    exclude:
+      - recipe/**
+
+build:
+  number: 0
+  noarch: generic
+  script:
+    - mkdir -p $PREFIX/lib/q/mod/kx
+    - cp -r tbl $PREFIX/lib/q/mod/kx/
+
+tests:
+  - script:
+    - test -f ${PREFIX}/lib/q/mod/kx/tbl/init.q
+
+about:
+  summary: Looks at a kdb-x table with statistics of each column and rows from evenly spaced places.
+  description: |
+    The kdb-x tbl module looks at a table. describe returns per-column
+    statistics, and peek returns the first rows and blocks of rows from evenly
+    spaced places, to look around in a table.
+  license: Apache-2.0
+  license_file: LICENSE
+  homepage: https://github.com/KxSystems/tbl
+  repository: https://github.com/KxSystems/tbl
+  documentation: https://github.com/KxSystems/tbl/blob/main/docs/reference.md
