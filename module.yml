@@ -1,6 +1,6 @@
 name: q-kx-tbl
 description: >-
-  The kdb-x tbl module looks at a table: statistics of each column, and rows from evenly spaced places.
+  The KDB-X tbl module looks at a table: statistics of each column, and rows from evenly spaced places.
 homepage: https://github.com/KxSystems/tbl
 namespace: kx.tbl
 
