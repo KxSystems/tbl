@@ -63,7 +63,7 @@ You're ready to check out the [reference](reference.md) to get started, or [run 
 
 ## Running the tests
 
-[`test.q`](../test.q) loads the module with `use` and checks `describe` and `peek` on small tables. The tests rely on the `kx.test` unit-testing module, so install that first.
+[`test.q`](../test.q) loads the module with `use` and checks `describe`, `peek`, `glimpse` and `toMarkdown` on small tables. The tests rely on the `kx.test` unit-testing module, so install that first.
 
 If you are using qmamba, install it into your active environment:
 
